@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SupportOS",
-            url: "https://github.com/Afri-exchange/supportos-ios/releases/download/1.0.0/SupportOS.xcframework.zip",
-            checksum: "869e5ae3bfb810040f5936eb1ef862219528d045d93e3dcf6b75705a5c9f3867"
+            url: "https://github.com/Afri-exchange/supportos-ios/releases/download/1.1.0/SupportOS.xcframework.zip",
+            checksum: "91a45fd8783addc686367b0bb52181e797694627abf776b27a7ad7838aa3c043"
         )
     ]
 )

@@ -13,7 +13,7 @@ https://github.com/Afri-exchange/supportos-ios
 and add the `SupportOS` library to your app. Or in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/Afri-exchange/supportos-ios", from: "1.0.0")
+.package(url: "https://github.com/Afri-exchange/supportos-ios", from: "1.1.0")
 ```
 
 The SDK works only for apps registered in SupportOS. The setup guide is in the SupportOS
